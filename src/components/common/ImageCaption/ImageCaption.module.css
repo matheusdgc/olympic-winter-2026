@@ -1,0 +1,46 @@
+.image-caption {
+  margin: 0;
+  overflow: hidden;
+}
+
+.image-caption--rounded .image-caption__wrapper {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.image-caption__wrapper {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-gray-200);
+}
+
+.image-caption__wrapper--landscape {
+  aspect-ratio: 16 / 9;
+}
+
+.image-caption__wrapper--square {
+  aspect-ratio: 1 / 1;
+}
+
+.image-caption__wrapper--portrait {
+  aspect-ratio: 3 / 4;
+}
+
+.image-caption__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.image-caption:hover .image-caption__img {
+  transform: scale(1.03);
+}
+
+.image-caption__caption {
+  margin-top: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+  text-align: center;
+  font-style: italic;
+}

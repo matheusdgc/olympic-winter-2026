@@ -1,0 +1,42 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.badge--default {
+  background-color: var(--color-gray-200);
+  color: var(--color-gray-700);
+}
+
+.badge--primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.badge--gold {
+  background-color: var(--color-gold);
+  color: var(--color-dark);
+}
+
+.badge--green {
+  background-color: var(--color-italy-green);
+  color: var(--color-white);
+}
+
+.badge--red {
+  background-color: var(--color-italy-red);
+  color: var(--color-white);
+}
+
+.badge--outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+}

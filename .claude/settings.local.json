@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(find:*)",
+      "Bash(npm run build:*)",
+      "Bash(ls:*)",
+      "Bash(xargs sed -i \"s|''../../../components''|''../../components''|g\")",
+      "Bash(node --version:*)",
+      "Bash(node migrate-css-modules.mjs:*)",
+      "Bash(npm --prefix \"i:/Repositories/3j-ga-pw3-2026-gitcolab-matheus-ricardo-daniel\" run build)",
+      "Bash(npx tsc:*)",
+      "WebFetch(domain:www.olympics.com)",
+      "WebFetch(domain:olympics.com)"
+    ]
+  }
+}
